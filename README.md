@@ -1,10 +1,5 @@
 
 # 4-Channel Infrared Measurement Analog PCB
-
-<img width="1280" height="720" alt="1785768373917" src="https://github.com/user-attachments/assets/e09dca81-9ba2-4b71-a751-c343feea3c94" />
-<img width="1116" height="595" alt="1785768343821" src="https://github.com/user-attachments/assets/dcbb8ea0-2f71-4fda-bf82-d87603e0d117" />
-
-
 ---
 
 ## Project Overview
@@ -14,6 +9,8 @@ A four-channel analog PCB for an infrared-based paper measurement system, design
 The instrument uses a halogen lamp and optical filters to take measurements across different infrared wavelength bands. Since water and cellulose absorb infrared radiation differently depending on wavelength, measuring multiple bands allows the system to determine paper moisture and cellulose fibre weight separately, from the same spot on the sheet.
 
 The project involved adapting the existing two-channel design to a four-channel architecture.
+<img width="1280" height="720" alt="1785768373917" src="https://github.com/user-attachments/assets/e09dca81-9ba2-4b71-a751-c343feea3c94" />
+<img width="1116" height="595" alt="1785768343821" src="https://github.com/user-attachments/assets/dcbb8ea0-2f71-4fda-bf82-d87603e0d117" />
 
 ## How It Works
 
