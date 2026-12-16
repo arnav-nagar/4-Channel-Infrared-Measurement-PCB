@@ -70,18 +70,6 @@ This arrangement allows the circuit to address the precision and noise requireme
 
 Worked on schematic recreation, extending the design from two to four channels, component and footprint selection, PCB placement and routing, grounding, and fabrication preparation as part of the industrial internship.
 
-## Repository Contents
-
-| File | Description |
-|---|---|
-| `Jasch_S1.kicad_sch` | Four-channel circuit schematic |
-| `Jasch_S1.kicad_pcb` | Two-layer PCB layout |
-| `Jasch_S1.kicad_pro` | KiCad project file |
-| `Jasch_S1pdf.pdf` | Schematic in PDF format |
-| `Jasch_lib.kicad_sym` | Custom symbol library used by the schematic |
-
-Open `Jasch_S1.kicad_pro` in KiCad to explore the project.
-
 ## Acknowledgement
 
 This project was completed as part of an industrial electronics internship at **Jasch Gauging Technologies** and is published with permission from the company.
